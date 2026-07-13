@@ -1,0 +1,483 @@
+2026-04-28 15:41:41,135 [INFO] =================================================================
+2026-04-28 15:41:41,135 [INFO] Step 3.5: 增强版重新标注unknown谱图
+2026-04-28 15:41:41,135 [INFO] =================================================================
+2026-04-28 15:41:41,136 [INFO] 从MGF文件中提取元数据...
+2026-04-28 15:41:41,157 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,287 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,463 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,498 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,521 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,579 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,610 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,610 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,629 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,634 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,651 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,663 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,670 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,706 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,707 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,707 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,708 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,708 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,708 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,709 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,709 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,709 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,710 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,710 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,710 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,710 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,711 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,711 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,712 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,712 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,712 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,713 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,713 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,713 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,714 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,714 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,715 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,715 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,732 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,758 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,758 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,758 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,759 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,759 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,760 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,760 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,760 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,760 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,761 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,761 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,761 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,787 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,807 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,829 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,829 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,830 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,831 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,831 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,831 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,832 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,832 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,832 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,832 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,833 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,833 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,833 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,833 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,834 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,834 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,911 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,925 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,926 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,926 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,927 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,948 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,967 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,994 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:41,995 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,006 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,027 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,043 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,087 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,101 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,103 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,156 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,157 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,157 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,158 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,158 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,158 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,159 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,172 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,277 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,315 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,315 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,316 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,316 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,316 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,317 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,317 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,317 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,318 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,318 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,367 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,367 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,368 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,368 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,368 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,369 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,369 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,369 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,370 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,370 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,418 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,419 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,419 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,419 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,420 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,420 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,421 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,421 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,421 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,422 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,459 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,460 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,460 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,460 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,461 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,461 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,461 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,462 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,462 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,463 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,487 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,488 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,488 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,488 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,489 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,495 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,787 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,812 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,813 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,813 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,813 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,814 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,814 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,825 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,825 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,825 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,898 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,899 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,899 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,899 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,899 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,900 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,900 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,900 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,911 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:42,912 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,040 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,051 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,062 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,112 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,157 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,170 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,233 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,269 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,287 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,287 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,287 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,288 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,288 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,288 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,289 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,289 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,291 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,292 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,293 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,293 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,294 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,294 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,294 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,295 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,416 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,416 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,417 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,417 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,417 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,417 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,418 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,419 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,420 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,420 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,421 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,422 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,425 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,425 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,426 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,426 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,426 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,427 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,428 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,429 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,430 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,430 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,432 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,444 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,444 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,444 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,445 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,445 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,445 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,446 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,446 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,447 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,447 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,448 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,448 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,449 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,449 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,449 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,450 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,476 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,477 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,477 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,477 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,478 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,478 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,478 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,479 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,495 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,496 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,497 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,497 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,508 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,508 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,509 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,509 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,509 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,509 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,510 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,511 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,511 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,513 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,514 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,515 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,528 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,528 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,529 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,529 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,529 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,530 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,531 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,532 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,532 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,534 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,537 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,537 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,537 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,538 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,538 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,539 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,539 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,540 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,541 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,542 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,542 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,542 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,544 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,550 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,550 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,550 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,550 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,551 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,551 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,552 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,552 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,553 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,554 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,554 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,555 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,609 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,610 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,610 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,611 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,611 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,612 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,612 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,612 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,613 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,613 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,613 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,613 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,614 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,618 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,618 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,619 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,619 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,619 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,620 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,620 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,620 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,621 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,621 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,774 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,774 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,775 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,775 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,775 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,776 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,776 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,776 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,777 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,777 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,786 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,786 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,787 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,787 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,788 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,788 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,788 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,788 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,789 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,789 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,824 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,824 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,842 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,842 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,846 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,847 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,847 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,894 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,975 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,975 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,975 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,976 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:43,976 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,093 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,094 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,094 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,095 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,095 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,128 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,129 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,129 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,130 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,130 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,130 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,131 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,131 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,132 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,132 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,133 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,133 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,133 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,134 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,134 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,134 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,135 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,135 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,135 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,136 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,136 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,136 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,137 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,137 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,137 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,138 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,138 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,139 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,139 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,140 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,140 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,140 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,140 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,141 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,141 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,141 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,141 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,142 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,142 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,142 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,142 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,143 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,143 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,143 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,143 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,144 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,144 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,144 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,144 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,145 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,145 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,145 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,145 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,146 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,146 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,146 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,147 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,147 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,147 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,147 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,148 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,149 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,150 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,150 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,150 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,151 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,151 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,151 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,152 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,152 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,153 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,153 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,153 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,154 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,155 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,156 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,156 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,156 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,157 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,157 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,157 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,158 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,158 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,158 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,338 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,357 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,674 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,676 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,678 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,680 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:44,865 [WARNING] No precursor_mz found in metadata.
+2026-04-28 15:41:56,462 [INFO] 从MGF文件中提取了 52410 个谱图的元数据
+2026-04-28 15:41:56,473 [INFO] 找到 46549 个unknown谱图
+2026-04-28 15:41:56,476 [INFO] 已知农药谱图: 5861 个
+2026-04-28 15:41:56,477 [INFO] 已知农药类别分布:
+2026-04-28 15:41:56,477 [INFO]   杀菌剂: 2247
+2026-04-28 15:41:56,477 [INFO]   除草剂: 1765
+2026-04-28 15:41:56,477 [INFO]   杀虫剂: 1017
+2026-04-28 15:41:56,477 [INFO]   植物生长调节剂: 433
+2026-04-28 15:41:56,477 [INFO]   灭鼠剂: 362
+2026-04-28 15:41:56,478 [INFO]   杀螨剂: 36
+2026-04-28 15:41:56,478 [INFO]   杀线虫剂: 1
+2026-04-28 15:41:56,545 [INFO] 策略1: 增强版InChIKey匹配（前8位）
+2026-04-28 15:41:56,550 [INFO] 已知InChIKey数量: 525
+2026-04-28 15:41:57,372 [INFO] 增强InChIKey匹配成功: 299
+2026-04-28 15:41:57,377 [INFO] 策略2: 基于SMILES子结构匹配
+2026-04-28 15:42:14,202 [INFO] SMILES子结构匹配成功: 179
+2026-04-28 15:42:14,209 [INFO] 策略3: 基于m/z的聚类分析
+2026-04-28 15:42:14,857 [INFO] m/z聚类分析成功: 12930
+2026-04-28 15:42:14,860 [INFO] 策略4: 基于仪器类型的统计推断
+2026-04-28 15:42:15,717 [INFO] 仪器统计推断成功: 3766
+2026-04-28 15:42:15,723 [INFO] 策略5: 基于谱图相似度的迁移标注
+2026-04-28 15:42:20,697 [INFO] 谱图相似度迁移成功: 29003
+2026-04-28 15:42:20,703 [INFO] 保存结果...
+2026-04-28 15:42:22,599 [INFO] 元数据已保存: E:/working/gym-test/dataconv_zjh/data/unprocessed_libraries/step3.5_output_enhanced\final_dataset_metadata.csv
+2026-04-28 15:42:22,599 [INFO] 生成标注后的MGF文件...
+2026-04-28 15:42:22,600 [INFO] 处理原始MGF文件: E:/working/gym-test/dataconv_zjh/data/unprocessed_libraries/step3_output/deduplicated_libraries.mgf
+2026-04-28 15:42:25,535 [INFO] MGF文件已保存: E:/working/gym-test/dataconv_zjh/data/unprocessed_libraries/step3.5_output_enhanced\final_dataset.mgf
+2026-04-28 15:42:25,535 [INFO] 成功更新谱图标注信息
+2026-04-28 15:42:25,535 [INFO] 成功重新标注: 46177/46549 (99.2%)
+2026-04-28 15:42:25,537 [INFO] 重新标注方法分布:
+2026-04-28 15:42:25,537 [INFO]   spectral_similarity: 29003
+2026-04-28 15:42:25,537 [INFO]   mz_clustering: 12930
+2026-04-28 15:42:25,537 [INFO]   instrument_statistics: 3766
+2026-04-28 15:42:25,537 [INFO]   enhanced_inchikey_8: 299
+2026-04-28 15:42:25,537 [INFO]   smiles_substructure: 179
+2026-04-28 15:42:25,539 [INFO] 重新标注后类别分布:
+2026-04-28 15:42:25,539 [INFO]   除草剂: 28178
+2026-04-28 15:42:25,539 [INFO]   杀菌剂: 10259
+2026-04-28 15:42:25,539 [INFO]   植物生长调节剂: 6623
+2026-04-28 15:42:25,539 [INFO]   杀虫剂: 4752
+2026-04-28 15:42:25,539 [INFO]   灭鼠剂: 2163
+2026-04-28 15:42:25,539 [INFO]   unknown: 372
+2026-04-28 15:42:25,540 [INFO]   杀螨剂: 62
+2026-04-28 15:42:25,540 [INFO]   杀线虫剂: 1
+2026-04-28 15:42:25,552 [INFO] Unknown比例降低: 99.2%
+2026-04-28 15:42:25,598 [INFO] Step 3.5 增强版完成！
